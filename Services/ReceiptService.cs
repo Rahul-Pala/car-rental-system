@@ -1,3 +1,6 @@
+using CarRentalSystem.Models;
+
+namespace CarRentalSystem.Services;
 public static class ReceiptService
 {
     public static void PrintReceipt(Customer customer, RentalCart cart)

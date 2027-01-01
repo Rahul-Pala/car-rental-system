@@ -1,3 +1,5 @@
+
+namespace CarRentalSystem.Models;
 public class StandardCar : Car
 {
     // Constructor

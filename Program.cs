@@ -1,4 +1,10 @@
-﻿// Create cars
+﻿using System.Formats.Asn1;
+using System.Runtime.InteropServices.Marshalling;
+using CarRentalSystem.Models;
+using CarRentalSystem.Payments;
+using CarRentalSystem.Services;
+
+// Create cars
 Car car1 = new StandardCar("Toyota", "Corolla", 60m);
 Car car2 = new StandardCar("Honda", "Civic", 70m);
 Car car3 = new LuxuryCar("BMW", "X5", 150m);

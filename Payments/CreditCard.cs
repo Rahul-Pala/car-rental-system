@@ -1,3 +1,4 @@
+namespace CarRentalSystem.Payments;
 public class CreditCard : IPayment
 {
     public void Pay(decimal amount)

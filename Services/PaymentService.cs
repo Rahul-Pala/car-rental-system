@@ -1,3 +1,6 @@
+using CarRentalSystem.Payments;
+
+namespace CarRentalSystem.Services;
 public class PaymentService
 {
     // Private field

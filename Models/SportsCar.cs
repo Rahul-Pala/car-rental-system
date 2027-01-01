@@ -1,3 +1,4 @@
+namespace CarRentalSystem.Models;
 public class SportsCar : Car
 {
     // Constructor

@@ -1,3 +1,4 @@
+namespace CarRentalSystem.Models;
 public abstract class Car
 {
     // Properties

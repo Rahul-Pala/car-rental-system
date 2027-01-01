@@ -1,3 +1,5 @@
+namespace CarRentalSystem.Payments;
+
 public class PayPal : IPayment
 {
     public void Pay(decimal amount)

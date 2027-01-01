@@ -1,3 +1,4 @@
+namespace CarRentalSystem.Services;
 public static class DiscountService
 {
     public static decimal CalculateDiscount(decimal subtotal, bool isMember)
@@ -16,3 +17,4 @@ public static class DiscountService
         }
     }
 }
+
